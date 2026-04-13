@@ -40,9 +40,3 @@ The application successfully runs a simple interactive game.
 This experiment demonstrated how to build a **basic game** in Flutter using widgets, state management, and user interaction.
 
 ---
-
-## How to Run
-1. Create a new Flutter project:  
-   ```bash
-   flutter create experiment_9
-   cd experiment_9
